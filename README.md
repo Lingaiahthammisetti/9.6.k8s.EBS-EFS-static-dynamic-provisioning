@@ -35,6 +35,7 @@ $kubectl exec -it ebs-static-nginx-pod -- bash
 $cd /usr/share/nginx/html/
 $echo "<h1>Hello from EBS Static volumes</h1>" > index.html
 
+
 # EBS Dynamic Provisioning  Steps:
 1. We need to install the EBS CSI drivers in EKS cluster.
    kubectl apply -k "github.com/kubernetes-sigs/aws-ebs-csi-driver/deploy/kubernetes/overlays/stable/?ref=release-1.32"
